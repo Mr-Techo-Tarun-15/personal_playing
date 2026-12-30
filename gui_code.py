@@ -1,3 +1,11 @@
+"""
+DISCLAIMER!
+THIS CODE IS NOT MINE! SOME ABSOLUTE GENIUS MADE IT, BUT I CANNOT REMEMBER HIS, HER, OR THEIR NAME!
+PLEASE KEEP THIS IN MIND WHEN VIEWING, AND PLEASE TRY TO FIND THE ORIGINAL PERSON!
+
+Thanks!
+"""
+
 import curses
 
 def menu(title: str, classes: list[str], color: str = 'white') -> int:
